@@ -1,5 +1,7 @@
 # Habit Tracker App
 
+https://expo.dev/accounts/kellen115/projects/habit-streak-app/updates/eb4a39f3-7dae-4257-81d1-e5c05749ffbe
+
 This is a basic habit tracking app built with React Native and Expo. You can add habits and track your streaks.
 
 ## How to Run the App
